@@ -1,6 +1,6 @@
-# FNB Stadium 3D Seat Viewer
+# Soccer Stadium 3D Seat Viewer
 
-A React + Vite prototype for exploring FNB Stadium sections, selecting illustrative seats—including seats in the corner blocks—and viewing a representative 3D perspective from the selected area.
+A React + Vite prototype for exploring soccer stadium sections, selecting illustrative seats—including seats in the corner blocks—and viewing a representative 3D perspective from the selected area.
 
 This is a visual seat viewer only. It does not sell tickets, reserve seats, or connect to live availability.
 
